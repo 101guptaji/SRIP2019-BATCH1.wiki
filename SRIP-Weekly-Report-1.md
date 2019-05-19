@@ -8,7 +8,7 @@ Week of Internship : 1
 
 Activities: Tried to understand the experiment. Decompiled the .jar file to get java code. Tried to understand that java code. Trying to convert java library and getting equivalent library/code in javascript. Also trying to understand the mean and covariance for different classes in Pattern Recognition.
 
-Issues/ Challenges :Understanding the experiment (Machine Learning Experiment:Learning the classifier from data). Checking the experiment if it is working on machine or not? Converting the same experiment into javascript.
+Issues/ Challenges :Understanding the experiment (Maximum likelihood estimation:Learning the classifier from data). Checking the experiment if it is working on machine or not? Converting the same experiment into javascript.
 
 Targets Achieved : Understood the experiment. also installed the simulator properly. experiment is working fine on machine. I had worked for approx. 15 hours in 3days.
 
