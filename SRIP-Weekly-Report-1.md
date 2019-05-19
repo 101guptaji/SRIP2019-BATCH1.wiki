@@ -2,7 +2,7 @@
 
 Student Name: Himanshu Gupta
 
-Mentor Name : Mr. Niranjan , Mr. Ayush
+Mentor Name :  Mr. Ayush, Mr. Niranjan
 
 Week of Internship : 1
 
